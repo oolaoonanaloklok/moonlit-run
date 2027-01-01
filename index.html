@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moonlit Run</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="hud">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <span>MOONLIT RUN</span>
+        </div>
+        <div class="stats">
+          <div><span class="stat-label">SHARDS</span><strong id="shards">0 / 5</strong></div>
+          <div><span class="stat-label">TIME</span><strong id="time">00:00</strong></div>
+        </div>
+      </header>
+
+      <div class="canvas-wrap" id="canvas-wrap">
+        <canvas id="game" width="960" height="540" aria-label="Moonlit Run platform game"></canvas>
+        <div class="screen" id="start-screen">
+          <div class="screen-card">
+            <p class="eyebrow">NIGHT 01</p>
+            <h1>Moonlit Run</h1>
+            <p>Collect the five moon shards and reach the beacon.</p>
+            <button id="start-button">Start run</button>
+            <div class="controls">A D / ARROWS <span>MOVE</span> &nbsp;&nbsp; W / SPACE <span>JUMP</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="touch-controls" aria-hidden="true">
+        <div class="touch-left">
+          <button id="left-button" aria-label="Move left">&#8592;</button>
+          <button id="right-button" aria-label="Move right">&#8594;</button>
+        </div>
+        <button id="jump-button" aria-label="Jump">&#8593;</button>
+      </div>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
